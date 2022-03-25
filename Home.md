@@ -1,1 +1,5 @@
-Welcome to the Miproyecto wiki!
+# Portada
+* Instalación del programa
+* Ejecución del programa
+* Uso del programa
+ 
