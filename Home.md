@@ -1,5 +1,5 @@
 # Portada
-* [Instalación](https://github.com/vgilb/Miproyecto/wiki/Instalaci%C3%B3n)
-* Ejecución del programa
-* Uso del programa
+* Instalación del programa - [Guía](https://github.com/vgilb/Miproyecto/wiki/Instalación)
+* Ejecución del programa - [Guía](https://github.com/vgilb/Miproyecto/wiki/Ejecución)
+* Uso del programa - [Guía](https://github.com/vgilb/Miproyecto/wiki/Uso)
  
